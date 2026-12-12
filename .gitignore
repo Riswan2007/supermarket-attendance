@@ -1,0 +1,35 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+release/
+*.log
+*.exe
+*.msi
+*.zip
+npm-debug.log*
+
+# Google OAuth Credentials & Tokens (NEVER commit secrets)
+client_secret*.json
+*credentials*.json
+*oauth*.json
+.env
+.env.*
+
+# Local SQLite Databases & Backups
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+Supermarket_Attendance_Backup_*.json
+
+# Generated Reports (contains staff names & salary details)
+details_in_pdf/
+*.pdf
+*.xlsx
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
